@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Clicker Game — Advanced</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header class="top">
+      <div>
+        <p class="mainCount">Next Stage</p>
+        <div id="timer" class="timer">10:00</div>
+        <div class="progress-wrap">
+          <div id="progress" class="progress"></div>
+        </div>
+      </div>
+
+      <div class="balance-wrap">
+        <p id="balance" class="balance">Balance: 0</p>
+        <p id="cycleInfo" class="cycle-info">Stage: 1 / 3</p>
+      </div>
+    </header>
+
+    <section class="mainBlock">
+      <img id="block-img"
+           src="dirtblock1.png"
+           class="block"
+           alt="block">
+    </section>
+
+    <section class="shop" id="shop">
+      <h2>Shop</h2>
+      <div class="shop-grid" id="shopGrid">
+        <!-- shop items filled by JS -->
+      </div>
+    </section>
+
+    <footer class="footer">
+      <button id="resetSave" class="btn">Reset Save</button>
+    </footer>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
